@@ -1,0 +1,3 @@
+{'etype': 'Technician', 'id': 'CD1', 'name': 'Budi', 'password': 'budi123'}
+{'etype': 'Receptionist', 'id': 'R02', 'name': 'Yousuf', 'password': '123'}
+{'etype': 'Technician', 'id': 'CD2', 'name': 'Steven', 'password': 'hakimm'}

@@ -1,0 +1,7 @@
+serviceid,userid,serviceType,status,collectionDate,outstandingFee,Urgency,TechnicianInCharge
+S1,C1,3,done,2025-04-07,430,urgent,CD1
+S2,C2,4,pending,-,180,normal,CD2
+S3,C3,5,done,2025-04-05,150,normal,CD1
+S4,C4,2,done,2025-03-25,90,normal,CD1
+S5,C5,4,done,2025-04-03,210,normal,CD1
+S6,C1,3,done,2025-03-15,430,urgent,CD2

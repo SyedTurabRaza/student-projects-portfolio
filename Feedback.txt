@@ -1,0 +1,3 @@
+
+S1,Excellent
+S6,Ok
